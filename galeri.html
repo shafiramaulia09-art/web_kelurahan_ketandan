@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri — Desa Ketandan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-logo-slot">
+          <img src="gambar/logo web.jpg" alt="Logo Desa"
+               onerror="this.style.display='none';this.parentElement.innerHTML='🏡';" />
+        </div>
+        <div class="nav-logo-text">
+          Desa Ketandan
+          <span>Klaten Utara · Klaten</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="unduhan.html">Unduhan</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== PAGE HERO ===================== -->
+  <section class="page-hero">
+    <div class="ph-label">Dokumentasi Kegiatan</div>
+    <h1>Galeri Desa Ketandan</h1>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="label">Foto Kegiatan</div>
+        <h2>Momen &amp; Aktivitas Desa</h2>
+        <p style="color:var(--text-muted);font-size:0.9rem;margin-top:8px;">
+        <div class="divider"></div>
+      </div>
+      <div class="gallery-grid">
+
+        <div class="gallery-item fade-up" data-caption="Sambang Warga Desa Ketandan">
+          <img src="gambar/foto1.jpg" alt="Sambang Warga"
+               onerror="this.style.display='none';this.parentElement.querySelector('.gallery-caption').style.opacity='1';this.parentElement.innerHTML+='<div class=\'gallery-placeholder\'><span>📷</span>Foto Kegiatan</div>';" />
+          <div class="gallery-caption">
+            <span class="gc-icon">📷</span>
+            <span class="gc-text">Sambang Warga Desa Ketandan</span>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="Kegiatan Penyaluran Pangan Desa Ketandan">
+          <img src="gambar/foto2.jpeg" alt="Penyaluran Pangan"
+               onerror="this.style.display='none';" />
+          <div class="gallery-caption">
+            <span class="gc-icon">📷</span>
+            <span class="gc-text">Kegiatan Penyaluran Pangan</span>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="Gema Takbir Keliling Desa Ketandan">
+          <img src="gambar/foto3.jpeg" alt="Takbir Keliling"
+               onerror="this.style.display='none';" />
+          <div class="gallery-caption">
+            <span class="gc-icon">📷</span>
+            <span class="gc-text">Gema Takbir Keliling Desa Ketandan</span>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="HUT Kemerdekaan RI Desa Ketandan">
+          <img src="gambar/foto4.jpeg" alt="HUT Kemerdekaan RI"
+               onerror="this.style.display='none';" />
+          <div class="gallery-caption">
+            <span class="gc-icon">📷</span>
+            <span class="gc-text">HUT Kemerdekaan RI Desa Ketandan</span>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="Kegiatan Bank Sampah Desa Ketandan">
+          <img src="gambar/foto5.jpeg" alt="Bank Sampah"
+               onerror="this.style.display='none';" />
+          <div class="gallery-caption">
+            <span class="gc-icon">📷</span>
+            <span class="gc-text">Kegiatan Bank Sampah Desa Ketandan</span>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="Kegiatan Gotong Royong Desa Ketandan">
+          <img src="gambar/foto6.jpeg" alt="Gotong Royong"
+               onerror="this.style.display='none';" />
+          <div class="gallery-caption">
+            <span class="gc-icon">📷</span>
+            <span class="gc-text">Kegiatan Gotong Royong Desa Ketandan</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-brand">Desa Ketandan</div>
+    <div class="footer-sub">Kecamatan Klaten Utara · Kabupaten Klaten · Jawa Tengah</div>
+    <p>Jl. Raden Patah No. 1, Ketandan, Klaten Utara, Klaten 57437</p>
+    <p style="margin-top:12px;">&copy; <span class="year"></span> Pemerintah Desa Ketandan. Hak Cipta Dilindungi.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

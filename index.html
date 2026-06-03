@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beranda — Desa Ketandan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== SPLASH ===================== -->
+  <div id="splash">
+    <div class="splash-inner">
+      <div class="splash-logo">
+        <img src="gambar/logo web.jpg" alt="Logo Desa"
+             onerror="this.style.display='none';this.parentElement.innerHTML='🏡';" />
+      </div>
+      <div class="splash-title">Desa Ketandan</div>
+      <div class="splash-sub">Kecamatan Klaten Utara · Kabupaten Klaten</div>
+      <div class="splash-loader"><div class="splash-bar"></div></div>
+    </div>
+  </div>
+
+  <!-- ===================== NAV ===================== -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-logo-slot">
+          <img src="gambar/logo web.jpg" alt="Logo Desa"
+               onerror="this.style.display='none';this.parentElement.innerHTML='🏡';" />
+        </div>
+        <div class="nav-logo-text">
+          Desa Ketandan
+          <span>Klaten Utara · Klaten</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="unduhan.html">Unduhan</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO FOTO ===================== -->
+  <section class="hero-photo">
+    <img src="gambar/kelurahan.jpg.jpg" alt="Foto Kantor Desa Ketandan"
+         class="hero-photo-img"
+         onerror="this.parentElement.classList.add('hero-photo--fallback')" />
+    <div class="hero-photo-overlay"></div>
+    <div class="hero-photo-content">
+      <div class="hero-photo-label">Pemerintah Desa</div>
+      <h1 class="hero-photo-title">Desa Ketandan</h1>
+      <p class="hero-photo-sub" id="welcomeMsg">Selamat Datang di Website Resmi Desa Ketandan</p>
+      <div class="hero-photo-loc">
+        <span>📍</span> Kecamatan Klaten Utara · Kabupaten Klaten · Jawa Tengah
+      </div>
+      <div class="hero-photo-btns">
+        <a href="profil.html" class="btn btn-primary">Lihat Profil Desa</a>
+        <a href="unduhan.html" class="btn btn-gold">Unduh Dokumen</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS ===================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="label">Sekilas Desa</div>
+        <h2>Desa Ketandan dalam Angka</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card fade-up">
+          <div class="stat-icon">🏘️</div>
+          <div class="stat-number">7</div>
+          <div class="stat-label">Dukuh / Pedukuhan</div>
+        </div>
+        <div class="stat-card fade-up">
+          <div class="stat-icon">🏠</div>
+          <div class="stat-number">9</div>
+          <div class="stat-label">Rukun Warga (RW)</div>
+        </div>
+        <div class="stat-card fade-up">
+          <div class="stat-icon">🏠</div>
+          <div class="stat-number">20</div>
+          <div class="stat-label">Rukun Tetangga (RT)</div>
+        </div>
+        <div class="stat-card fade-up">
+          <div class="stat-icon">📮</div>
+          <div class="stat-number">57437</div>
+          <div class="stat-label">Kode Pos</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LAYANAN ===================== -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="label">Layanan &amp; Informasi</div>
+        <h2>Apa yang Kami Sediakan</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="card-grid">
+        <div class="card fade-up">
+          <div class="card-icon">🏛️</div>
+          <h3>Profil Desa</h3>
+          <p>Informasi lengkap sejarah, wilayah, batas desa, dan susunan pemerintahan Desa Ketandan.</p>
+        </div>
+        <div class="card fade-up">
+          <div class="card-icon">🖼️</div>
+          <h3>Galeri Kegiatan</h3>
+          <p>Dokumentasi foto kegiatan, event, dan momen penting di Desa Ketandan.</p>
+        </div>
+        <div class="card fade-up">
+          <div class="card-icon">📄</div>
+          <h3>Unduhan Dokumen</h3>
+          <p>Unduh flyer event desa dan pengumuman resmi pemerintah desa dalam format JPG &amp; PDF.</p>
+        </div>
+        <div class="card fade-up">
+          <div class="card-icon">📞</div>
+          <h3>Kontak &amp; Saran</h3>
+          <p>Hubungi kantor desa atau sampaikan saran dan aspirasi Anda melalui formulir online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-brand">Desa Ketandan</div>
+    <div class="footer-sub">Kecamatan Klaten Utara · Kabupaten Klaten · Jawa Tengah</div>
+    <p>Jl. Raden Patah No. 1, Ketandan, Klaten Utara, Klaten 57437</p>
+    <p style="margin-top:12px;">&copy; <span class="year"></span> Pemerintah Desa Ketandan. Hak Cipta Dilindungi.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

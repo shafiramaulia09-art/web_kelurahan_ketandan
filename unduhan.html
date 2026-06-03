@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unduhan — Desa Ketandan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-logo-slot">
+          <img src="gambar/logo web.jpg" alt="Logo Desa"
+               onerror="this.style.display='none';this.parentElement.innerHTML='🏡';" />
+        </div>
+        <div class="nav-logo-text">
+          Desa Ketandan
+          <span>Klaten Utara · Klaten</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="unduhan.html">Unduhan</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== PAGE HERO ===================== -->
+  <section class="page-hero">
+    <div class="ph-label">Dokumen Resmi</div>
+    <h1>Unduhan Desa Ketandan</h1>
+  </section>
+
+  <!-- ===================== UNDUHAN ===================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="label">Dokumen &amp; Pengumuman</div>
+        <h2>File yang Tersedia</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="download-list">
+
+        <div class="download-card fade-up">
+          <div class="dl-icon">📋</div>
+          <div class="dl-info">
+            <h3>Flyer Gema Takbir Keliling</h3>
+            <p>Pengumuman kegiatan Gema Takbir Keliling · Format JPG</p>
+          </div>
+          <a href="gambar/flyer.jpeg" class="btn btn-primary" download>Unduh</a>
+        </div>
+
+        <div class="download-card fade-up">
+          <div class="dl-icon">📄</div>
+          <div class="dl-info">
+            <h3>Surat Pemberitahuan </h3>
+            <p>Informasi Pelaksanaan Gema Takbir Keliling · Format PDF</p>
+          </div>
+          <a href="surat/surat_pemberitahuan.pdf" class="btn btn-primary" download>Unduh</a>
+        </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-brand">Desa Ketandan</div>
+    <div class="footer-sub">Kecamatan Klaten Utara · Kabupaten Klaten · Jawa Tengah</div>
+    <p>Jl. Raden Patah No. 1, Ketandan, Klaten Utara, Klaten 57437</p>
+    <p style="margin-top:12px;">&copy; <span class="year"></span> Pemerintah Desa Ketandan. Hak Cipta Dilindungi.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

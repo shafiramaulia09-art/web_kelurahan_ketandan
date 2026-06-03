@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak — Desa Ketandan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-logo-slot">
+          <img src="gambar/logo web.jpg" alt="Logo Desa"
+               onerror="this.style.display='none';this.parentElement.innerHTML='🏡';" />
+        </div>
+        <div class="nav-logo-text">
+          Desa Ketandan
+          <span>Klaten Utara · Klaten</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="unduhan.html">Unduhan</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== PAGE HERO ===================== -->
+  <section class="page-hero">
+    <div class="ph-label">Hubungi Kami</div>
+    <h1>Kontak Desa Ketandan</h1>
+  </section>
+
+  <!-- ===================== KONTAK ===================== -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- INFO KONTAK -->
+        <div>
+          <div class="section-header" style="text-align:left; margin-bottom:36px;">
+            <div class="label">Informasi</div>
+            <h2>Kantor Desa</h2>
+            <div class="divider" style="margin:14px 0 0;"></div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="ico">📍</div>
+            <div>
+              <h4>Alamat</h4>
+              <p>Jl. Raden Patah No. 1, Ketandan,<br>Klaten Utara, Klaten 57437</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="ico">🕐</div>
+            <div>
+              <h4>Jam Pelayanan</h4>
+              <p>Senin – Jumat: 08.00 – 15.00 WIB<br>Sabtu – Minggu: Tutup</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="ico">📞</div>
+            <div>
+              <h4>Telepon</h4>
+              <p>(0272) 330377</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="ico">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p>kelurahanketandan2017@gmail.com</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FORM KONTAK -->
+        <div>
+          <div class="section-header" style="text-align:left; margin-bottom:36px;">
+            <div class="label">Formulir</div>
+            <h2>Kirim Pesan</h2>
+            <div class="divider" style="margin:14px 0 0;"></div>
+          </div>
+
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="nama">Nama Lengkap</label>
+              <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="email@contoh.com" required />
+            </div>
+            <div class="form-group">
+              <label for="topik">Topik</label>
+              <select id="topik" name="topik">
+                <option value="">-- Pilih Topik --</option>
+                <option>Pertanyaan Umum</option>
+                <option>Saran &amp; Masukan</option>
+                <option>Pengaduan</option>
+                <option>Lainnya</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="pesan">Pesan</label>
+              <textarea id="pesan" name="pesan" placeholder="Tulis pesan Anda di sini..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+              Kirim Pesan
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-brand">Desa Ketandan</div>
+    <div class="footer-sub">Kecamatan Klaten Utara · Kabupaten Klaten · Jawa Tengah</div>
+    <p>Jl. Raden Patah No. 1, Ketandan, Klaten Utara, Klaten 57437</p>
+    <p style="margin-top:12px;">&copy; <span class="year"></span> Pemerintah Desa Ketandan. Hak Cipta Dilindungi.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
